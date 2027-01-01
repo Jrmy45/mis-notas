@@ -1,8 +1,4 @@
-# Mis notas de aprendizaje
-
-Este es mi primer repositorio para entender cómo funciona GitHub.
-
-## Cosas que estoy probando
-- Crear un repositorio
-- Editar archivos en la nube
-- Guardar cambios con commits
+## Mi progreso
+- Aprendí qué es un repositorio.
+- Hice mi primer commit.
+- Ahora estoy probando una rama.
